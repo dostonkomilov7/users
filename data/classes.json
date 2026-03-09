@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Google",
+        "floor": 2,
+        "size": 24
+    },
+    {
+        "id": 2,
+        "name": "Youtube",
+        "floor": 2,
+        "size": 29
+    }
+]
